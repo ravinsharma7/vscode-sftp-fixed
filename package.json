@@ -5,10 +5,6 @@
   "version": "1.16.4",
   "publisher": "ravinsharma7",
   "author": "Ravin Sharma (https://github.com/ravinsharma7)",
-  "contributors": [
-    "Natizyskunk <natan.fourie@hotmail.fr> (https://github.com/Natizyskunk)",
-    "liximomo (https://github.com/liximomo)"
-  ],
   "engines": {
     "vscode": "^1.64.2"
   },
