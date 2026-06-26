@@ -5,6 +5,7 @@
 !dist/extension.js
 !package.json
 !README.md
+!THIRD_PARTY_NOTICES.md
 !CHANGELOG.md
 !LICENSE
 !resources/**/*

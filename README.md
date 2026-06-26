@@ -1,4 +1,8 @@
-# sftp sync extension for VS Code
+# SFTP Fixed
+
+This fork is prepared for VS Code and Node compatibility fixes under [@ravinsharma7](https://github.com/ravinsharma7). It is based on the maintained [@Natizyskunk](https://github.com/Natizyskunk/) fork of [liximomo's SFTP plugin](https://github.com/liximomo/vscode-sftp.git).
+
+The inherited upstream code remains MIT licensed. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 New maintained and updated version by [@Natizyskunk](https://github.com/Natizyskunk/) 😀 <!-- and [@satiromarra](https://github.com/satiromarra) --> <br>
 (Forked from the no longer maintained [liximomo's SFTP plugin](https://github.com/liximomo/vscode-sftp.git))

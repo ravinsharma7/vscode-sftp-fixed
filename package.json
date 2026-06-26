@@ -1,21 +1,24 @@
 {
-  "name": "sftp",
-  "displayName": "SFTP",
-  "description": "SFTP/FTP sync",
-  "version": "1.16.3",
-  "publisher": "Natizyskunk",
-  "author": "Natizyskunk <natan.fourie@hotmail.fr> (https://github.com/Natizyskunk)",
+  "name": "sftp-fixed",
+  "displayName": "SFTP Fixed",
+  "description": "SFTP/FTP sync fork prepared for VS Code and Node compatibility fixes.",
+  "version": "1.16.4",
+  "publisher": "ravinsharma7",
+  "author": "Ravin Sharma (https://github.com/ravinsharma7)",
+  "contributors": [
+    "Natizyskunk <natan.fourie@hotmail.fr> (https://github.com/Natizyskunk)",
+    "liximomo (https://github.com/liximomo)"
+  ],
   "engines": {
     "vscode": "^1.64.2"
   },
   "bugs": {
-    "url": "https://github.com/Natizyskunk/vscode-sftp/issues",
-    "email": "natan.fourie@hotmail.fr"
+    "url": "https://github.com/ravinsharma7/vscode-sftp-fixed/issues"
   },
-  "homepage": "https://github.com/Natizyskunk/vscode-sftp/blob/master/README.md",
+  "homepage": "https://github.com/ravinsharma7/vscode-sftp-fixed#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Natizyskunk/vscode-sftp.git"
+    "url": "git+ssh://git@github.com/ravinsharma7/vscode-sftp-fixed.git"
   },
   "license": "MIT",
   "categories": [
@@ -701,7 +704,7 @@
     "dev": "webpack --mode development --watch",
     "test": "jest",
     "package": "vsce package",
-    "pub:debug": "rm -rf _debug && mkdir _debug && vsce package --out _debug/sftp-debug.vsix && cd _debug && git init && git commit --allow-empty -m 'update debug package' && git checkout -b debug-pacakge && cp ../INSTALL_DEBUG.md README.md  && git add . && git commit -am 'update debug package' && git push git@github.com:Natizyskunk/vscode-sftp.git debug-pacakge --force"
+    "pub:debug": "rm -rf _debug && mkdir _debug && vsce package --out _debug/sftp-fixed-debug.vsix && cd _debug && git init && git commit --allow-empty -m 'update debug package' && git checkout -b debug-package && cp ../INSTALL_DEBUG.md README.md  && git add . && git commit -am 'update debug package' && git push git@github.com:ravinsharma7/vscode-sftp-fixed.git debug-package --force"
   },
   "devDependencies": {
     "@types/fs-extra": "^9.0.13",
@@ -710,6 +713,7 @@
     "@types/node": "^9.6.51",
     "@types/vscode": "1.40",
     "@types/webpack-env": "^1.13.6",
+    "@vscode/vsce": "^3.9.2",
     "braces": ">=2.3.1",
     "glob-parent": ">=5.1.2",
     "jest": "^29.0.3",
